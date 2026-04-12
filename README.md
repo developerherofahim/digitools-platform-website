@@ -18,7 +18,7 @@ The project focuses on clean UI design, interactive functionality, and real-worl
 - JSON (for product data)
 
 
-# Technology that I use
+# Key Features:
 
 - 🛒 Dynamic Cart System : Add, remove, and manage products with real-time updates in the cart and navbar count.
 - 🔄 Product & Cart Toggle System : Easily switch between product listing and cart view with interactive UI.
