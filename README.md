@@ -8,12 +8,21 @@
 
 The project focuses on clean UI design, interactive functionality, and real-world e-commerce features such as cart management, product toggling, and checkout handling.</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Technology that I use
 
-Currently, two official plugins are available:
+- React.js
+- Tailwind CSS
+- DaisyUI
+- JavaScript (ES6+)
+- React-Toastify
+- JSON (for product data)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+
+
+
+
+
+
 
 ## React Compiler
 
