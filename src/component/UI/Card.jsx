@@ -40,7 +40,7 @@ const Card = ({product, cart, setCart, price, setPrice,}) => {
                     </li>
                 </ul>
                 <div>
-                    <button onClick={handleToAddCart} className={`btn bg-linear-to-r from-[#4F39F6] to-[#9514FA] btn-block rounded-full text-white`}disabled={isSelected}>Buy Now</button>
+                    <button onClick={handleToAddCart} className={` ${!isSelected? 'btn bg-linear-to-r from-[#4F39F6] to-[#9514FA] btn-block rounded-full text-white': 'btn btn-disabled btn-block rounded-full'}`} disabled={isSelected}>{isSelected? 'Added To Cart' : 'Buy Now'}</button>
                 </div>
             </div>
         </div>

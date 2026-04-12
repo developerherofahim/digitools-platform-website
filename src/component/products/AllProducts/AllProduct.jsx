@@ -107,7 +107,7 @@ const AllProduct = ({ cart,setCart, price, setPrice }) => {
     console.log(products)
 
     return (
-        <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-4 items-center mt-10'>
+        <div className='grid md:grid-cols-2 md:gap-3 lg:grid-cols-3 lg:gap-4 items-center mt-10'>
             {
                 products.map((product) => {
                     return <Card  price={price} setPrice={setPrice} cart={cart} setCart={setCart} product={product}></Card>
