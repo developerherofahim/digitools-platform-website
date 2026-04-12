@@ -1,4 +1,4 @@
-# Digital Tools Buying Website
+# Digital Tools Buying Website (DigiTools)
 
 
 # Project Overview
